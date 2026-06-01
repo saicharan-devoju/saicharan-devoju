@@ -64,10 +64,10 @@ I enjoy turning ideas into projects, learning new technologies, and continuously
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/saicharan-devoju)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/saicharan-devoju-1194b3391)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saicharan-devoju-1194b3391)
 
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saicharandevoju29@gmail.com)
 
----
+- ---
 
 ⭐ Always learning, building, and exploring new technologies.
